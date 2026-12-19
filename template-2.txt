@@ -1,0 +1,16 @@
+Server administration runbook · Fictional example
+
+Prerequisites — Confirm owner approval, recovery point and test results.
+Window — Saturday 20:00–21:00 Manila.
+Checks — Record baseline service health and storage. Apply the approved update.
+Rollback — If a critical check fails, stop and have the owner restore the prior release.
+Verification — Confirm sign-in and a sample transaction.
+Handover — Log version, time and outstanding issues.
+
+Blank template
+Prerequisites — 
+Window — 
+Checks — 
+Rollback — 
+Verification — 
+Handover — 

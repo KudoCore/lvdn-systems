@@ -1,0 +1,14 @@
+Knowledge-base article · Fictional example
+
+Problem — Weekly inquiry report shows no rows.
+Audience — Booking coordinators.
+Steps — Clear saved filters. Select the correct week and team. Refresh the report.
+Expected result — The report includes a known inquiry from that week.
+Escalate — If still empty, send the report date and reference number to support. Omit personal details.
+
+Blank template
+Problem — 
+Audience — 
+Steps — 
+Expected result — 
+Escalate — 

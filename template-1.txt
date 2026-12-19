@@ -1,0 +1,18 @@
+Helpdesk incident record · Fictional example
+
+Symptom — Booking screen fails to load.
+Impact — Two coordinators cannot open the calendar.
+Priority — High, same-day bookings affected.
+Checks — Reproduced in two browsers and confirmed the service alert.
+Escalation — Application owner accepted the report.
+Verification — Both coordinators opened the calendar after recovery.
+Closing note — Record the outage window and link the service notice.
+
+Blank template
+Symptom — 
+Impact — 
+Priority — 
+Checks — 
+Escalation — 
+Verification — 
+Closing note — 

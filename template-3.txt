@@ -1,0 +1,16 @@
+Database operations checklist · Fictional example
+
+Job status — Overnight backup completed.
+Storage — Check remaining capacity against retention needs.
+Permissions — Review changes against approved requests.
+Restore evidence — Locate the dated isolated restore report.
+Exception — No recent report attached. A successful backup alone does not verify recovery.
+Follow-up — Database owner to schedule a restore test and attach evidence.
+
+Blank template
+Job status — 
+Storage — 
+Permissions — 
+Restore evidence — 
+Exception — 
+Follow-up — 
